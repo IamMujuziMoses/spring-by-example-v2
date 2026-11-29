@@ -248,9 +248,9 @@ Planned topics:
 - [x] Native image constraints
 - [x] Reflection
 - [x] Resource configuration
-- 🚧 Runtime hints
+- [x] Runtime hints
 - 🚧 Build-time processing
-- ⬜ Native testing
+- 🚧 Native testing
 - ⬜ Containerized native applications
 
 ---

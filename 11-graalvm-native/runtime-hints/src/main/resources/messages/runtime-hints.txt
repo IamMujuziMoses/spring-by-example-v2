@@ -1,0 +1,2 @@
+Spring Runtime Hints provide metadata that helps GraalVM Native Image
+understand application features that require dynamic access at runtime.
