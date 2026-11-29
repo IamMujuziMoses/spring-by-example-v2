@@ -247,9 +247,9 @@ Planned topics:
 - [x] Spring AOT
 - [x] Native image constraints
 - [x] Reflection
-- 🚧 Resource configuration
+- [x] Resource configuration
 - 🚧 Runtime hints
-- ⬜ Build-time processing
+- 🚧 Build-time processing
 - ⬜ Native testing
 - ⬜ Containerized native applications
 

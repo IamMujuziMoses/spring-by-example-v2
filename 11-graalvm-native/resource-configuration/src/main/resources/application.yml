@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: resource-configuration
+
+server:
+  port: 8094
