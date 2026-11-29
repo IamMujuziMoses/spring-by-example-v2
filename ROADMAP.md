@@ -249,9 +249,9 @@ Planned topics:
 - [x] Reflection
 - [x] Resource configuration
 - [x] Runtime hints
-- 🚧 Build-time processing
+- [x] Build-time processing
 - 🚧 Native testing
-- ⬜ Containerized native applications
+- 🚧 Containerized native applications
 
 ---
 
