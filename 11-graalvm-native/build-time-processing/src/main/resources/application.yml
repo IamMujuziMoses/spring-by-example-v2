@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: build-time-processing
+
+server:
+  port: 8096
