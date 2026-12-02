@@ -150,6 +150,7 @@
         <module>11-graalvm-native/resource-configuration</module>
         <module>11-graalvm-native/runtime-hints</module>
         <module>11-graalvm-native/build-time-processing</module>
+        <module>11-graalvm-native/native-testing</module>
 
     </modules>
 
