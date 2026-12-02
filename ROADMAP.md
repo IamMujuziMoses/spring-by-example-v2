@@ -250,7 +250,7 @@ Planned topics:
 - [x] Resource configuration
 - [x] Runtime hints
 - [x] Build-time processing
-- 🚧 Native testing
+- [x] Native testing
 - 🚧 Containerized native applications
 
 ---
