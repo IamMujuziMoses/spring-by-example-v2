@@ -251,7 +251,7 @@ Planned topics:
 - [x] Runtime hints
 - [x] Build-time processing
 - [x] Native testing
-- 🚧 Containerized native applications
+- [x] Containerized native applications
 
 ---
 
@@ -261,8 +261,8 @@ Planned topics:
 
 Planned topics:
 
-- ⬜ Kotlin fundamentals for Spring developers
-- ⬜ Kotlin classes and data classes
+- 🚧 Kotlin fundamentals for Spring developers
+- 🚧 Kotlin classes and data classes
 - ⬜ Null safety
 - ⬜ Extension functions
 - ⬜ Kotlin configuration
