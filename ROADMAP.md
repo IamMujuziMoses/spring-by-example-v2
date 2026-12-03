@@ -31,8 +31,8 @@ Examples should be focused enough to understand individually while collectively 
 | 08 - Spring Integration   | [x] Completed  |
 | 09 - Spring Cloud         | [x] Completed  |
 | 10 - Spring AI            | [x] Completed  |
-| 11 - GraalVM Native       | 🚧 In Progress |
-| 12 - Kotlin               | ⬜ Planned      |
+| 11 - GraalVM Native       | [x] Completed  |
+| 12 - Kotlin               | 🚧 In Progress |
 
 ---
 
