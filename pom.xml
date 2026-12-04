@@ -153,11 +153,15 @@
         <module>11-graalvm-native/native-testing</module>
         <module>11-graalvm-native/containerized-native-application</module>
 
+        <!--    12 Kotlin              -->
+        <module>12-kotlin/kotlin-fundamentals</module>
+
     </modules>
 
     <properties>
 
         <java.version>21</java.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <spring-boot.version>4.1.2</spring-boot.version>
         <spring-modulith.version>2.1.2</spring-modulith.version>
         <spring-cloud.version>2025.1.4</spring-cloud.version>
@@ -272,6 +276,47 @@
                             </goals>
                         </execution>
                     </executions>
+                </plugin>
+
+                <plugin>
+                    <groupId>org.jetbrains.kotlin</groupId>
+                    <artifactId>kotlin-maven-plugin</artifactId>
+                    <version>${kotlin.version}</version>
+
+                    <executions>
+
+                        <execution>
+                            <id>kotlin-compile</id>
+                            <phase>process-sources</phase>
+                            <goals>
+                                <goal>compile</goal>
+                            </goals>
+                            <configuration>
+                                <sourceDirs>
+                                    <source>src/main/kotlin</source>
+                                </sourceDirs>
+                            </configuration>
+                        </execution>
+
+                        <execution>
+                            <id>kotlin-test-compile</id>
+                            <phase>process-test-sources</phase>
+                            <goals>
+                                <goal>test-compile</goal>
+                            </goals>
+                            <configuration>
+                                <sourceDirs>
+                                    <source>src/test/kotlin</source>
+                                </sourceDirs>
+                            </configuration>
+                        </execution>
+
+                    </executions>
+
+                    <configuration>
+                        <jvmTarget>${java.version}</jvmTarget>
+                    </configuration>
+
                 </plugin>
 
             </plugins>
