@@ -155,6 +155,7 @@
 
         <!--    12 Kotlin              -->
         <module>12-kotlin/kotlin-fundamentals</module>
+        <module>12-kotlin/kotlin-classes</module>
 
     </modules>
 
@@ -338,6 +339,7 @@
                     <excludes>
                         <exclude>**/*Application.class</exclude>
                         <exclude>**/*ApplicationSetup.class</exclude>
+                        <exclude>**/MainKt.class</exclude>
                     </excludes>
                 </configuration>
 
