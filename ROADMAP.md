@@ -263,9 +263,9 @@ Planned topics:
 
 - [x] Kotlin fundamentals for Spring developers
 - [x] Kotlin classes and data classes
-- 🚧 Null safety
+- [x] Null safety
 - 🚧 Extension functions
-- ⬜ Kotlin configuration
+- 🚧 Kotlin configuration
 - ⬜ Dependency injection with Kotlin
 - ⬜ Kotlin and Spring Boot
 - ⬜ Kotlin testing
