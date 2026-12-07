@@ -123,3 +123,41 @@ jobs:
           fi
 
           echo "All Java files contain an @author Javadoc tag."
+
+  validate-kotlin-authors:
+    name: Validate Kotlin @author KDocs
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Check Kotlin @author tags
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          failed=0
+
+          while IFS= read -r -d '' kotlin_file; do
+            if ! grep -Eq '^[[:space:]]*\*?[[:space:]]*@author([[:space:]]|$)' "$kotlin_file"; then
+              echo "::error file=$kotlin_file::Missing @author KDoc tag"
+              echo "Missing @author: $kotlin_file"
+              failed=1
+            fi
+          done < <(
+            find . \
+              -type f \
+              -name "*.kt" \
+              -not -path "./.git/*" \
+              -not -path "*/target/*" \
+              -print0
+          )
+
+          if [[ "$failed" -ne 0 ]]; then
+            echo ""
+            echo "Kotlin @author validation failed."
+            exit 1
+          fi
+
+          echo "All Kotlin files contain an @author KDoc tag."
