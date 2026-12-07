@@ -157,6 +157,7 @@
         <module>12-kotlin/kotlin-fundamentals</module>
         <module>12-kotlin/kotlin-classes</module>
         <module>12-kotlin/kotlin-null-safety</module>
+        <module>12-kotlin/kotlin-extension-functions</module>
 
     </modules>
 
