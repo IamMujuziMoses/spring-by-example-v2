@@ -266,9 +266,9 @@ Planned topics:
 - [x] Null safety
 - [x] Extension functions
 - [x] Kotlin configuration
-- 🚧 Dependency injection with Kotlin
+- [x] Dependency injection with Kotlin
 - 🚧 Kotlin and Spring Boot
-- ⬜ Kotlin testing
+- 🚧 Kotlin testing
 - ⬜ Coroutines
 - ⬜ Kotlin with WebFlux
 
