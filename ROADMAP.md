@@ -265,9 +265,9 @@ Planned topics:
 - [x] Kotlin classes and data classes
 - [x] Null safety
 - [x] Extension functions
-- 🚧 Kotlin configuration
+- [x] Kotlin configuration
 - 🚧 Dependency injection with Kotlin
-- ⬜ Kotlin and Spring Boot
+- 🚧 Kotlin and Spring Boot
 - ⬜ Kotlin testing
 - ⬜ Coroutines
 - ⬜ Kotlin with WebFlux
