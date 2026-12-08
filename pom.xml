@@ -160,6 +160,7 @@
         <module>12-kotlin/kotlin-extension-functions</module>
         <module>12-kotlin/kotlin-configuration</module>
         <module>12-kotlin/kotlin-dependency-injection</module>
+        <module>12-kotlin/kotlin-spring-boot</module>
 
     </modules>
 
@@ -343,6 +344,7 @@
                     <excludes>
                         <exclude>**/*Application.class</exclude>
                         <exclude>**/*ApplicationSetup.class</exclude>
+                        <exclude>**/*ApplicationKt.class</exclude>
                         <exclude>**/MainKt.class</exclude>
                     </excludes>
                 </configuration>
