@@ -161,6 +161,7 @@
         <module>12-kotlin/kotlin-configuration</module>
         <module>12-kotlin/kotlin-dependency-injection</module>
         <module>12-kotlin/kotlin-spring-boot</module>
+        <module>12-kotlin/kotlin-testing</module>
 
     </modules>
 
