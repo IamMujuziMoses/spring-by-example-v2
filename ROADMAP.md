@@ -269,7 +269,7 @@ Planned topics:
 - [x] Dependency injection with Kotlin
 - [x] Kotlin and Spring Boot
 - [x] Kotlin testing
-- 🚧 Coroutines
+- [x] Coroutines
 - 🚧 Kotlin with WebFlux
 
 ---
