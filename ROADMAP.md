@@ -270,7 +270,7 @@ Planned topics:
 - [x] Kotlin and Spring Boot
 - [x] Kotlin testing
 - [x] Coroutines
-- 🚧 Kotlin with WebFlux
+- [x] Kotlin with WebFlux
 
 ---
 
