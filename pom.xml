@@ -162,6 +162,7 @@
         <module>12-kotlin/kotlin-dependency-injection</module>
         <module>12-kotlin/kotlin-spring-boot</module>
         <module>12-kotlin/kotlin-testing</module>
+        <module>12-kotlin/kotlin-coroutines</module>
 
     </modules>
 
@@ -341,15 +342,6 @@
                 <artifactId>jacoco-maven-plugin</artifactId>
                 <version>${maven.jacoco.version}</version>
 
-                <configuration>
-                    <excludes>
-                        <exclude>**/*Application.class</exclude>
-                        <exclude>**/*ApplicationSetup.class</exclude>
-                        <exclude>**/*ApplicationKt.class</exclude>
-                        <exclude>**/MainKt.class</exclude>
-                    </excludes>
-                </configuration>
-
                 <executions>
 
                     <execution>
@@ -365,6 +357,14 @@
                         <goals>
                             <goal>report</goal>
                         </goals>
+                        <configuration>
+                            <excludes>
+                                <exclude>**/*Application.class</exclude>
+                                <exclude>**/*ApplicationSetup.class</exclude>
+                                <exclude>**/*ApplicationKt.class</exclude>
+                                <exclude>**/MainKt.class</exclude>
+                            </excludes>
+                        </configuration>
                     </execution>
 
                 </executions>
