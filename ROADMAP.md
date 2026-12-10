@@ -19,20 +19,20 @@ Examples should be focused enough to understand individually while collectively 
 > - 🚧 In Progress
 
 
-| Module                    | Status         |
-|---------------------------|----------------|
-| 01 - Spring Security      | [x] Completed  |
-| 02 - Spring Data          | [x] Completed  |
-| 03 - Reactive Spring      | [x] Completed  |
-| 04 - Spring Modulith      | [x] Completed  |
-| 05 - Spring Testing       | [x] Completed  |
-| 06 - Capstone Application | [x] Completed  |
-| 07 - Spring Batch         | [x] Completed  |
-| 08 - Spring Integration   | [x] Completed  |
-| 09 - Spring Cloud         | [x] Completed  |
-| 10 - Spring AI            | [x] Completed  |
-| 11 - GraalVM Native       | [x] Completed  |
-| 12 - Kotlin               | 🚧 In Progress |
+| Module                    | Status        |
+|---------------------------|---------------|
+| 01 - Spring Security      | [x] Completed |
+| 02 - Spring Data          | [x] Completed |
+| 03 - Reactive Spring      | [x] Completed |
+| 04 - Spring Modulith      | [x] Completed |
+| 05 - Spring Testing       | [x] Completed |
+| 06 - Capstone Application | [x] Completed |
+| 07 - Spring Batch         | [x] Completed |
+| 08 - Spring Integration   | [x] Completed |
+| 09 - Spring Cloud         | [x] Completed |
+| 10 - Spring AI            | [x] Completed |
+| 11 - GraalVM Native       | [x] Completed |
+| 12 - Kotlin               | [x] Completed |
 
 ---
 
